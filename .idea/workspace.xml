@@ -2,8 +2,13 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="ea7c4836-17ec-4943-a904-13336a2d2b03" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/modulo1/agendamento-hospitalar" beforeDir="false" afterPath="$PROJECT_DIR$/modulo1/agendamento-hospitalar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/modulo1/agendamento-hospitalar/notebooks por aula/aula13/Bootcamp Data Science Alura - Agendamento Hospitalar.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/modulo1/agendamento-hospitalar/notebooks por aula/aula13/Bootcamp Data Science Alura - Agendamento Hospitalar.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/modulo1/aula2/Bootcamp Data Science Alura - Agendamento Hospitalar.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/modulo1/aula2/Bootcamp Data Science Alura - Agendamento Hospitalar.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/modulo1/aula3/Bootcamp Data Science Alura - Agendamento Hospitalar.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/modulo1/aula3/Bootcamp Data Science Alura - Agendamento Hospitalar.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/modulo1/aula4/Bootcamp Data Science Alura - Agendamento Hospitalar.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/modulo1/aula4/Bootcamp Data Science Alura - Agendamento Hospitalar.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/modulo1/aula5/Bootcamp Data Science Alura - Agendamento Hospitalar.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/modulo1/aula5/Bootcamp Data Science Alura - Agendamento Hospitalar.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/modulo1/aula6/Bootcamp Data Science Alura - Agendamento Hospitalar.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/modulo1/aula6/Bootcamp Data Science Alura - Agendamento Hospitalar.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/modulo1/aula7/Bootcamp Data Science Alura - Agendamento Hospitalar.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/modulo1/aula7/Bootcamp Data Science Alura - Agendamento Hospitalar.ipynb" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -12,6 +17,9 @@
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
   </component>
   <component name="ProjectId" id="21G6vGKSuvobRmXm8vKdpl8B2kP" />
   <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
@@ -23,6 +31,7 @@
     <property name="RunOnceActivity.OpenProjectViewOnStart" value="true" />
     <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
     <property name="last_opened_file_path" value="$PROJECT_DIR$" />
+    <property name="settings.editor.selected.configurable" value="preferences.pluginManager" />
   </component>
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
@@ -34,5 +43,16 @@
       <updated>1637555308002</updated>
     </task>
     <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
   </component>
 </project>
